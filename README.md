@@ -81,7 +81,7 @@
 | --- | --- | --- |
 | 🫀 [**Healthcare Edge Computing**](https://github.com/suhas107/capstone-project-24_heartattack) | Capstone (team of 5): priority-based edge/cloud task scheduling for IoT patient data with ML risk prediction | Python · Java · iFogSim2 |
 | 🖼️ [**Portfolabs**](https://www.portfolabs.com) · [Code](https://github.com/sandeshreddy2006/Portfolio-automation) | Portfolio builder for non-coders (team of 2). I built the editor, publishing, image storage and Gemini writing help with rate limits | Next.js · FastAPI · PostgreSQL · Gemini |
-| 📍 **Radius** | Cognizant NPN GCP Hackathon (team of 6, shortlisted): events app with Snap-a-Poster (Gemini on Vertex AI), 187 tests in CI and SLO monitoring | Cloud Run · Firestore · Pub/Sub · Vertex AI |
+| 📍 [**Radius**](https://github.com/Nearby-Events-Team/Nearby-Events) | Cognizant NPN GCP Hackathon (team of 6, shortlisted): events app with Snap-a-Poster (Gemini on Vertex AI), 187 tests in CI and SLO monitoring | Cloud Run · Firestore · Pub/Sub · Vertex AI |
 
 ---
 
