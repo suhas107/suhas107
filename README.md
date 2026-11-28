@@ -26,7 +26,9 @@
 - 🎓 Computer Science student who likes turning ideas into working software
 - 🌐 Building **full-stack web apps** with React, Node.js, Express, MongoDB and Flask
 - 🔐 Interested in **secure backends**: auth, MFA, RBAC and applied cryptography
-- 🛰️ Exploring **edge computing**, **IoT** and **computer vision** (YOLO on Raspberry Pi)
+- 🤖 Building **AI features with Gemini**: LLM-to-SQL with guardrails, AI writing help that never invents facts, poster-to-form extraction
+- 📋 Also into **product and business analysis**: a [LinkedIn Jobs product teardown](https://drive.google.com/file/d/1pFHG_OgFqOCusmiTWBLnp6TO3c3O5fOi/view?usp=sharing) and a [MyLab business case study](https://drive.google.com/file/d/1i5BjPWZA1_ur-jNtXiBsBOxsDsfoFRTR/view?usp=sharing)
+- 🛰️ Exploring **edge computing** and **IoT**
 - 🌱 Currently sharpening: system design, testing and cloud deployment
 - 💃 Off the keyboard: dancer with Natyasudha (Amrita's dance club), Class Rep and Co-Head of Eventide at Anokha 2026
 - 🤝 Open to internships and collaboration on interesting projects
@@ -40,14 +42,14 @@
 **Languages**<br/>
 <img src="https://skillicons.dev/icons?i=js,python,java,cpp,c,html,css&theme=dark" />
 
-**Frontend & desktop**<br/>
-<img src="https://skillicons.dev/icons?i=react,vite,electron&theme=dark" />
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite&theme=dark" />
 
-**Backend & databases**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask,mongodb,sqlite&theme=dark" />
+**Backend, databases & cloud**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,postgres,mongodb,sqlite,gcp&theme=dark" />
 
-**ML, IoT & tools**<br/>
-<img src="https://skillicons.dev/icons?i=pytorch,opencv,arduino,raspberrypi,git,github,vercel,postman,vscode&theme=dark" />
+**IoT & tools**<br/>
+<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,git,github,vercel,postman,vscode&theme=dark" />
 
 </div>
 
@@ -71,15 +73,15 @@
 | 🌾 [**IP Management Portal**](https://github.com/suhas107/IP-MANAGEMENT-portal) | Patents, varieties and licenses for ICAR-IIRR with email 2FA, deadline calendar and analytics | Flask · SQLAlchemy · Chart.js |
 | 🧪 [**Laboratory Portal**](https://github.com/suhas107/laboratory-portal) | Lab management suite for people, projects, publications and inventory | React · Express · SQLite |
 | 🔐 [**VisitorPass**](https://github.com/suhas107/VisitorPass) | Visitor passes with TOTP MFA, RBAC, encryption, signatures and QR validation | Flask · Cryptography |
-| 💧 [**Drip Irrigation System**](https://github.com/suhas107/drip-irrigation-system) | Soil-moisture-driven irrigation controller, ~25% water saved | Arduino · Embedded C |
+| 💧 [**Drip Irrigation System**](https://github.com/suhas107/drip-irrigation-system) | Soil-moisture-driven irrigation controller that waters only when the soil is dry | Arduino · Embedded C |
 
 **🤝 Team projects**
 
 | Project | What it is | Stack |
 | --- | --- | --- |
 | 🫀 [**Healthcare Edge Computing**](https://github.com/suhas107/capstone-project-24_heartattack) | Capstone (team of 5): priority-based edge/cloud task scheduling for IoT patient data with ML risk prediction | Python · Java · iFogSim2 |
-| 🚁 [**Drone Object Detection**](https://github.com/suhas107/Drone-Object-Detection) | Real-time YOLOv11 detection on drone footage, optimised for Raspberry Pi | Python · YOLO · NCNN |
-| 🎟️ [**Ticket Venuma**](https://github.com/suhas107/ticket-venuma) | Movie ticket booking desktop app with showtimes, seats and payments | Electron · JavaScript |
+| 🖼️ [**Portfolabs**](https://github.com/sandeshreddy2006/Portfolio-automation) | Portfolio builder for non-coders (team of 2). I built the editor, publishing, image storage and Gemini writing help with rate limits | Next.js · FastAPI · PostgreSQL · Gemini |
+| 📍 **Radius** | Cognizant NPN GCP Hackathon (team of 6, shortlisted): events app with Snap-a-Poster (Gemini on Vertex AI), 187 tests in CI and SLO monitoring | Cloud Run · Firestore · Pub/Sub · Vertex AI |
 
 ---
 
